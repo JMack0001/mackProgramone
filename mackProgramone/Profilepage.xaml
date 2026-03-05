@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="mackProgramone.ProfilePage"
+             Title="Profile"
+             BackgroundColor="Goldenrod">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="30" Spacing="20">
+
+            <Label Text="Student Profile"
+                   FontSize="26"
+                   FontAttributes="Bold"
+\                   HorizontalOptions="Center"
+                   TextColor="Black"/>
+
+            <Image Source="asulogo.jpeg"
+                   HeightRequest="200"
+                   Aspect="AspectFit"/>
+
+            
+            <Label Text="Name: Jay Mack"
+                   FontSize="18"
+                   TextColor="Black"/>
+
+            <Label Text="Major: Computer Science"
+                   FontSize="18"
+                   TextColor="Black"/>
+
+            <Label Text="Graduation Year: 2026"
+                   FontSize="18"
+                   TextColor="Black"/>
+
+            
+            <Button Text="Cheer"
+                    BackgroundColor="#FFD700"
+                    TextColor="Black"
+                    CornerRadius="12"
+                    Clicked="OnCheerClicked"/>
+
+            <Button Text="Back"
+                    BackgroundColor="#800000"
+                    TextColor="White"
+                    CornerRadius="12"
+                    Clicked="OnBackClicked"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

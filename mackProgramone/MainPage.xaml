@@ -1,0 +1,38 @@
+﻿8<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="mackProgramone.MainPage"
+             BackgroundColor="Goldenrod">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+
+            <Image
+                Source="campus.jpeg"
+                HeightRequest="185"
+                Aspect="AspectFit"/>
+
+            <Label
+                Text="WELCOME RAMS!"
+                FontSize="26"
+                FontAttributes="Bold"
+                HorizontalOptions="Center"/>
+
+            <Label
+                Text="Albany State is a great place to learn and grow. We are proud Golden Rams!"
+                HorizontalTextAlignment="Center"/>
+
+            <Button
+                Text="Go to Profile"
+                BackgroundColor="DarkRed"
+                TextColor="White"
+                FontSize="20"
+                Clicked="OnProfileClicked"
+                HorizontalOptions="Fill" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
